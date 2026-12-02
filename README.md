@@ -12,7 +12,7 @@ claude plugin marketplace add chrischall/mcp-marketplace
 claude plugin install zillow-mcp@chrischall
 ```
 
-## Servers (84)
+## Servers (85)
 
 ### data
 
@@ -23,6 +23,10 @@ claude plugin install zillow-mcp@chrischall
 ### education
 
 - **[Artsonia](https://github.com/chrischall/artsonia-mcp)** (`artsonia-mcp`) — MCP server for Artsonia — access student portfolios, post comments, and manage fans via natural language
+
+### entertainment
+
+- **[Board Game Arena](https://github.com/chrischall/boardgamearena-mcp)** (`boardgamearena-mcp`) — Board Game Arena for Claude — your tables, game state, move advice and confirm-gated moves through your signed-in session
 
 ### finance
 
@@ -53,7 +57,7 @@ claude plugin install zillow-mcp@chrischall
 - **[kiaaccess](https://github.com/chrischall/kiaaccess-mcp)** (`kiaaccess`) — Vehicle status, location, odometer, EV charge state, and confirmation-gated door, climate, and charging commands
 - **[remind-mcp](https://github.com/chrischall/remind-mcp)** (`remind-mcp`) — Read Remind classes, chats and messages.
 - **[schoolpass](https://github.com/chrischall/schoolpass-mcp)** (`schoolpass`) — Students, arrival/dismissal calendar, pending pickup changes, authorized drivers, dismissal locations, and school info for a parent account
-- **[simplepractice](https://github.com/chrischall/simplepractice-mcp)** (`simplepractice`) — Read a SimplePractice Client Portal — appointments, invoices and superbills, documents to sign, and practice announcements. Signs in with the portal's own passwordless emailed link; requests go straight to the portal's JSON:API over your own session.
+- **[simplepractice](https://github.com/chrischall/simplepractice-mcp)** (`simplepractice`) — Use a SimplePractice Client Portal — appointments (request, cancel or reschedule, after you confirm), invoices and superbills, documents to sign, and practice announcements. Signs in with the portal's own passwordless emailed link; requests go straight to the portal's JSON:API over your own session.
 
 ### productivity
 

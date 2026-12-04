@@ -230,7 +230,7 @@
         "repo": "chrischall/band-mcp"
       },
       "description": "Unofficial BAND (band.us) tools for Claude — bands, posts, comments, events, members and chats via MCP",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Chris Chall"
       },
@@ -863,7 +863,7 @@
         "repo": "chrischall/hellofresh-mcp"
       },
       "description": "Unofficial HelloFresh (US) tools for Claude — subscription, weekly deliveries, menus, meal picks, skips and box sizes via MCP",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "author": {
         "name": "Chris Chall"
       },
@@ -1160,7 +1160,7 @@
         "repo": "chrischall/maxpreps-mcp"
       },
       "description": "MCP server for MaxPreps — read any US high school's team schedules, scores, records, rosters, stat leaders and athlete careers. Reads the site's public server-rendered data; no account or API key.",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1534,7 +1534,7 @@
         "repo": "chrischall/schoolpass-mcp"
       },
       "description": "Students, arrival/dismissal calendar, pending pickup changes, authorized drivers, dismissal locations, and school info for a parent account",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "author": {
         "name": "Chris Chall"
       },
@@ -1978,7 +1978,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.32.0",
+      "version": "0.34.3",
       "author": {
         "name": "Chris Hall"
       },

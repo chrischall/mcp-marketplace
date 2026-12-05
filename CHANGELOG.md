@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.0.15](https://github.com/chrischall/mcp-marketplace/compare/v1.0.14...v1.0.15) (2026-12-05)
+
+
+### Bug Fixes
+
+* refresh the plugin catalog from the source repos ([#85](https://github.com/chrischall/mcp-marketplace/issues/85)) ([fd642d1](https://github.com/chrischall/mcp-marketplace/commit/fd642d140820db73ed57417c8818595b49d38853))
+* refresh the plugin catalog from the source repos ([#87](https://github.com/chrischall/mcp-marketplace/issues/87)) ([755bff1](https://github.com/chrischall/mcp-marketplace/commit/755bff194533eb409ea8a69f0711a35b5070ae85))
+* refresh the plugin catalog from the source repos ([#88](https://github.com/chrischall/mcp-marketplace/issues/88)) ([40747c0](https://github.com/chrischall/mcp-marketplace/commit/40747c0393aa6cf65995d4b23cfd109e839c03af))
+* refresh the plugin catalog from the source repos ([#89](https://github.com/chrischall/mcp-marketplace/issues/89)) ([4fe6646](https://github.com/chrischall/mcp-marketplace/commit/4fe66469f3ca751be12d6b8245db22cb40dcde73))
+* refresh the plugin catalog from the source repos ([#90](https://github.com/chrischall/mcp-marketplace/issues/90)) ([0cee8a6](https://github.com/chrischall/mcp-marketplace/commit/0cee8a645bc390b021970a67517b8470db1a9b76))
+* refresh the plugin catalog from the source repos ([#91](https://github.com/chrischall/mcp-marketplace/issues/91)) ([c457e0e](https://github.com/chrischall/mcp-marketplace/commit/c457e0efffc5867b2db75b858455c7abb724aa30))
+* refresh the plugin catalog from the source repos ([#92](https://github.com/chrischall/mcp-marketplace/issues/92)) ([0f1d1c5](https://github.com/chrischall/mcp-marketplace/commit/0f1d1c5f1a66cdb4bc0989af8d77236ab5215b40))
+* refresh the plugin catalog from the source repos ([#93](https://github.com/chrischall/mcp-marketplace/issues/93)) ([f6a77c7](https://github.com/chrischall/mcp-marketplace/commit/f6a77c7926bd091bd73efbe6a3da7e9cc87a21e0))
+* refresh the plugin catalog from the source repos ([#94](https://github.com/chrischall/mcp-marketplace/issues/94)) ([c956f00](https://github.com/chrischall/mcp-marketplace/commit/c956f00cf1c482ee0cab35e5624586e7d4e1bdc1))
+* refresh the plugin catalog from the source repos ([#95](https://github.com/chrischall/mcp-marketplace/issues/95)) ([cc48a1c](https://github.com/chrischall/mcp-marketplace/commit/cc48a1ccbf75d071073960169b3478ca881ab25f))
+* refresh the plugin catalog from the source repos ([#97](https://github.com/chrischall/mcp-marketplace/issues/97)) ([249b9e2](https://github.com/chrischall/mcp-marketplace/commit/249b9e24faafb9eee7275899382b783b3cb7d5ce))
+* refresh the plugin catalog from the source repos ([#98](https://github.com/chrischall/mcp-marketplace/issues/98)) ([a6ebc71](https://github.com/chrischall/mcp-marketplace/commit/a6ebc71d672eb11ad7ba9d5c20ce15801b180b18))
+* refresh the plugin catalog from the source repos ([#99](https://github.com/chrischall/mcp-marketplace/issues/99)) ([3492344](https://github.com/chrischall/mcp-marketplace/commit/34923449566a832206401a3e446e80d03c90e322))
+
 ## [1.0.14](https://github.com/chrischall/mcp-marketplace/compare/v1.0.13...v1.0.14) (2026-11-05)
 
 

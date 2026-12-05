@@ -60,7 +60,9 @@ branch ruleset) runs the script tests (`python3 -m unittest discover -s tests -t
 `scripts/validate.py` (which also fails if `metadata.version` drifts from
 `.release-please-manifest.json`, or if any `source`, `homepage` or
 `repository` points anywhere but a `chrischall` GitHub repo) and the formatting check. No build,
-no Node — Python only.
+no Node — Python only. The job's first and last steps are the shared
+`arm-gate` and `report-ci-gated` actions from `chrischall/workflows`. Only the
+Python steps between them belong to this repo.
 
 <!-- pr-workflow:v3 -->
 ## Pull requests & release notes

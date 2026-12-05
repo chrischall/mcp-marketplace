@@ -1184,7 +1184,7 @@
         "repo": "chrischall/microsoft-teams-mcp"
       },
       "description": "MCP server for Microsoft Teams — read any chat or channel, your unread messages, and their attachments, and send messages and reactions (each confirmed first), via your signed-in browser session",
-      "version": "0.15.1",
+      "version": "0.16.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1304,7 +1304,7 @@
         "repo": "chrischall/office-outlook-mcp"
       },
       "description": "MCP server for Outlook / Microsoft 365 — triage unread mail, reply, answer meeting invites and schedule meetings, plus folders, calendar, contacts and tasks, with confirmation before anything is sent",
-      "version": "0.14.0",
+      "version": "0.16.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1978,7 +1978,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.34.3",
+      "version": "0.36.1",
       "author": {
         "name": "Chris Hall"
       },

@@ -12,7 +12,7 @@ claude plugin marketplace add chrischall/mcp-marketplace
 claude plugin install zillow-mcp@chrischall
 ```
 
-## Servers (85)
+## Servers (98)
 
 ### data
 
@@ -81,12 +81,25 @@ claude plugin install zillow-mcp@chrischall
 - **[Evite](https://github.com/chrischall/evite-mcp)** (`evite`) — Evite tools for Claude — list events, guest lists & RSVPs, RSVP, message guests, and create/edit events via MCP
 - **[GetYourGuide](https://github.com/chrischall/getyourguide-mcp)** (`getyourguide`) — GetYourGuide tours and activities for Claude — search, details, options, and reviews via MCP
 - **[gogcli](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp)** (`gogcli-mcp`) — Google Sheets (and more) for Claude via gogcli — read, write, and manage spreadsheets
+- **[gogcli (Admin)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-admin)** (`gogcli-mcp-admin`) — Google Workspace Admin for Claude via gogcli — auth + Workspace users, groups, group members and org units (Admin SDK Directory API)
+- **[gogcli (AdSense)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-adsense)** (`gogcli-mcp-adsense`) — Google AdSense for Claude via gogcli — auth + read-only AdSense accounts, ad units, channels, payments and reports
+- **[gogcli (Analytics)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-analytics)** (`gogcli-mcp-analytics`) — Google Analytics for Claude via gogcli — auth + read-only GA4 account summaries and reports (Analytics Admin + Data APIs)
+- **[gogcli (Backup)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-backup)** (`gogcli-mcp-backup`) — Encrypted Google account backups for Claude via gogcli — auth + gog backup (init, push, status, verify, export)
 - **[gogcli (Classroom)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-classroom)** (`gogcli-mcp-classroom`) — Extended Google Classroom for Claude via gogcli — auth + full Classroom support (courses, rosters, coursework, submissions, announcements, topics, invitations)
+- **[gogcli (Config)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-config)** (`gogcli-mcp-config`) — gogcli configuration for Claude — auth + gog config (get, set, list, keys, path, per-account Gmail no-send guards)
 - **[gogcli (Docs)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-docs)** (`gogcli-mcp-docs`) — Extended Google Docs for Claude via gogcli — auth + full Docs and comments support
 - **[gogcli (Drive)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-drive)** (`gogcli-mcp-drive`) — Extended Google Drive for Claude via gogcli — auth + full Drive support (upload, download, permissions, comments, shared drives)
+- **[gogcli (Forms)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-forms)** (`gogcli-mcp-forms`) — Google Forms for Claude via gogcli — auth + forms, questions, publishing, responses and response watches
+- **[gogcli (Groups)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-groups)** (`gogcli-mcp-groups`) — Google Groups for Claude via gogcli — auth + Google Groups and their members via the Cloud Identity API (Workspace only)
+- **[gogcli (Keep)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-keep)** (`gogcli-mcp-keep`) — Google Keep for Claude via gogcli — auth + notes and attachments (Workspace only, via a service account with domain-wide delegation)
 - **[gogcli (Maps)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-maps)** (`gogcli-mcp-maps`) — Trip mapping for Claude via gogcli — Google Places lookups (hours, website, phone, open-at checks) and trip stops as pins on a map
+- **[gogcli (Photos)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-photos)** (`gogcli-mcp-photos`) — Google Photos for Claude via gogcli — auth + app-created media and albums, uploads, and the Photos Picker
+- **[gogcli (Search Console)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-searchconsole)** (`gogcli-mcp-searchconsole`) — Google Search Console for Claude via gogcli — auth + sites, search analytics queries, sitemaps and URL inspection
 - **[gogcli (Sheets)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-sheets)** (`gogcli-mcp-sheets`) — Extended Google Sheets for Claude via gogcli — auth + full Sheets support
+- **[gogcli (Sites)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-sites)** (`gogcli-mcp-sites`) — Google Sites for Claude via gogcli — auth + new Google Sites, listed and read as Drive files
 - **[gogcli (Slides)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-slides)** (`gogcli-mcp-slides`) — Extended Google Slides for Claude via gogcli — auth + full Slides support (create, edit, export, templates, markdown)
+- **[gogcli (Tasks)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-tasks)** (`gogcli-mcp-tasks`) — Google Tasks for Claude via gogcli — auth + task lists and tasks (add, update, complete, move, clear)
+- **[gogcli (YouTube)](https://github.com/chrischall/gogcli-mcp/tree/main/packages/gogcli-mcp-youtube)** (`gogcli-mcp-youtube`) — YouTube for Claude via gogcli — auth + videos, channels, playlists, comments, subscriptions and search (YouTube Data API v3)
 - **[Harris Teeter](https://github.com/chrischall/harristeeter-mcp)** (`harristeeter-mcp`) — MCP server for Harris Teeter — groceries, cart, pickup times and checkout
 - **[HelloFresh](https://github.com/chrischall/hellofresh-mcp)** (`hellofresh`) — Unofficial HelloFresh (US) tools for Claude — subscription, weekly deliveries, menus, meal picks, skips and box sizes via MCP
 - **[Hemnet](https://github.com/chrischall/hemnet-mcp)** (`hemnet`) — Hemnet.se real estate tools for Claude — search, sold prices, listings, and market stats via MCP

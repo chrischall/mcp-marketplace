@@ -254,7 +254,7 @@
         "repo": "chrischall/boardgamearena-mcp"
       },
       "description": "Board Game Arena for Claude — your tables, game state, move advice and confirm-gated moves through your signed-in session",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -376,7 +376,7 @@
         "repo": "chrischall/creditkarma-mcp"
       },
       "description": "MCP server for Credit Karma — sync and query your transactions, spending, and accounts via natural language",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -567,7 +567,7 @@
         "repo": "chrischall/gemini-mcp"
       },
       "description": "Generate and edit images with Google Gemini image models (Nano Banana / Nano Banana Pro) via natural language prompts",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1535,7 +1535,7 @@
         "repo": "chrischall/microsoft-teams-mcp"
       },
       "description": "MCP server for Microsoft Teams — read any chat or channel, your unread messages, and their attachments, and send messages and reactions (each confirmed first), via your signed-in browser session",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1655,7 +1655,7 @@
         "repo": "chrischall/office-outlook-mcp"
       },
       "description": "MCP server for Outlook / Microsoft 365 — triage unread mail, reply, answer meeting invites and schedule meetings, plus folders, calendar, contacts and tasks, with confirmation before anything is sent",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1680,7 +1680,7 @@
         "repo": "chrischall/ofw-mcp"
       },
       "description": "OurFamilyWizard co-parenting tools for Claude — messages, calendar, expenses, and journal via MCP",
-      "version": "2.30.0",
+      "version": "2.31.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2072,7 +2072,7 @@
         "repo": "chrischall/splitwise-mcp"
       },
       "description": "MCP server for Splitwise — manage expenses, groups, and friends via natural language",
-      "version": "3.7.1",
+      "version": "3.7.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -2254,7 +2254,7 @@
         "repo": "chrischall/untappd-mcp"
       },
       "description": "MCP server for Untappd — search beers/breweries/venues, read profiles/check-ins/wishlists, and post check-ins, toasts, and comments",
-      "version": "2.7.0",
+      "version": "2.8.0",
       "author": {
         "name": "Chris Hall"
       },

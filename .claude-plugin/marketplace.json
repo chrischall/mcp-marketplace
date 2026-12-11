@@ -254,7 +254,7 @@
         "repo": "chrischall/boardgamearena-mcp"
       },
       "description": "Board Game Arena for Claude — your tables, game state, move advice and confirm-gated moves through your signed-in session",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -352,7 +352,7 @@
         "repo": "chrischall/concur-mcp"
       },
       "description": "Unofficial SAP Concur tools for Claude — expense reports, expenses, receipts and trips via MCP",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1655,7 +1655,7 @@
         "repo": "chrischall/office-outlook-mcp"
       },
       "description": "MCP server for Outlook / Microsoft 365 — triage unread mail, reply, answer meeting invites and schedule meetings, plus folders, calendar, contacts and tasks, with confirmation before anything is sent",
-      "version": "0.17.0",
+      "version": "0.17.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -2329,7 +2329,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.38.0",
+      "version": "0.39.1",
       "author": {
         "name": "Chris Hall"
       },

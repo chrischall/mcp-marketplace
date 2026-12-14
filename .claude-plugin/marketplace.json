@@ -1372,6 +1372,30 @@
       "category": "productivity"
     },
     {
+      "name": "ink",
+      "displayName": "Ink Cards",
+      "source": {
+        "source": "github",
+        "repo": "chrischall/ink-mcp"
+      },
+      "description": "Ink Cards for Claude — browse and personalize cards on your own account (read/prepare only) via MCP",
+      "version": "0.1.0",
+      "author": {
+        "name": "Chris Hall"
+      },
+      "homepage": "https://github.com/chrischall/ink-mcp",
+      "repository": "https://github.com/chrischall/ink-mcp",
+      "license": "MIT",
+      "keywords": [
+        "ink",
+        "ink cards",
+        "sincerely",
+        "cards",
+        "mcp"
+      ],
+      "category": "productivity"
+    },
+    {
       "name": "insync-mcp",
       "displayName": "InSync Patient Portal",
       "source": {
@@ -2329,7 +2353,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.42.3",
+      "version": "0.43.1",
       "author": {
         "name": "Chris Hall"
       },

@@ -1379,7 +1379,7 @@
         "repo": "chrischall/ink-mcp"
       },
       "description": "Ink Cards for Claude — browse and personalize cards on your own account (read/prepare only) via MCP",
-      "version": "0.1.0",
+      "version": "0.4.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2353,7 +2353,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.43.1",
+      "version": "0.44.0",
       "author": {
         "name": "Chris Hall"
       },

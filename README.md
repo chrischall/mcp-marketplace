@@ -12,7 +12,7 @@ claude plugin marketplace add chrischall/mcp-marketplace
 claude plugin install zillow-mcp@chrischall
 ```
 
-## Servers (99)
+## Servers (100)
 
 ### data
 
@@ -112,6 +112,7 @@ claude plugin install zillow-mcp@chrischall
 - **[Jobber Client Hub](https://github.com/chrischall/jobber-mcp)** (`jobber`) — Read the Jobber Client Hub your home-service providers share with you — appointments, invoices, quotes and requests — via MCP
 - **[Juggle](https://github.com/chrischall/juggle-mcp)** (`juggle-mcp`) — MCP server for Juggle (whyjuggle.com) — browse your sits and sitters, read messages, and post or manage sits via natural language
 - **[Microsoft Teams](https://github.com/chrischall/microsoft-teams-mcp)** (`microsoft-teams-mcp`) — MCP server for Microsoft Teams — read any chat or channel, your unread messages, and their attachments, and send messages and reactions (each confirmed first), via your signed-in browser session
+- **[Mixbook](https://github.com/chrischall/mixbook-mcp)** (`mixbook`) — Mixbook for Claude — make photo books, calendars, cards and prints and fill the cart on your own account (never checkout) via MCP
 - **[MyAtriumHealth](https://github.com/chrischall/myatriumhealth-mcp)** (`myatriumhealth-mcp`) — Read MyAtriumHealth (Epic MyChart) records — test results, medications, allergies, immunizations, health issues, visits — by relaying requests through the user's signed-in browser tab via the ContextMint Bridge extension.
 - **[My Hot Lunchbox](https://github.com/chrischall/myhotlunchbox-mcp)** (`myhotlunchbox-mcp`) — MCP server for My Hot Lunchbox — school lunch calendar, ordering, and payments. Signs in server-side with the parent account credentials.
 - **[Outlook (Microsoft 365)](https://github.com/chrischall/office-outlook-mcp)** (`office-outlook-mcp`) — MCP server for Outlook / Microsoft 365 — triage unread mail, reply, answer meeting invites and schedule meetings, plus folders, calendar, contacts and tasks, with confirmation before anything is sent

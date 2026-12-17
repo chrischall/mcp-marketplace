@@ -301,7 +301,7 @@
         "repo": "chrischall/canvas-parent-mcp"
       },
       "description": "Canvas LMS (Instructure) MCP server for Claude — student/observer access via natural language",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -1330,7 +1330,7 @@
         "repo": "chrischall/iaqualink-mcp"
       },
       "description": "MCP server for iAqualink pool equipment — read pool/spa temperatures and equipment state, and switch pumps, heaters, lights and aux circuits with confirmation",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -2377,7 +2377,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.46.2",
+      "version": "0.46.3",
       "author": {
         "name": "Chris Hall"
       },

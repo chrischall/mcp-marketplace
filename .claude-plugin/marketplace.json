@@ -1330,7 +1330,7 @@
         "repo": "chrischall/iaqualink-mcp"
       },
       "description": "MCP server for iAqualink pool equipment — read pool/spa temperatures and equipment state, and switch pumps, heaters, lights and aux circuits with confirmation",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "author": {
         "name": "Chris Hall"
       },

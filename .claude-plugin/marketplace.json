@@ -42,7 +42,7 @@
         "repo": "chrischall/alexa-mcp"
       },
       "description": "MCP server for Amazon Alexa — Echo devices, announcements, routines, smart home, shopping/to-do lists and alarms",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -352,7 +352,7 @@
         "repo": "chrischall/concur-mcp"
       },
       "description": "Unofficial SAP Concur tools for Claude — expense reports, expenses, receipts and trips via MCP",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -400,7 +400,7 @@
         "repo": "chrischall/crowntowncompost-mcp"
       },
       "description": "MCP server for the Crown Town Compost customer portal — view pickups and invoices, skip a service, and report a missed collection. Authenticates server-side with a session cookie you already hold, or your own portal username and password.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -471,7 +471,7 @@
         "repo": "chrischall/eventbrite-mcp"
       },
       "description": "MCP server for Eventbrite — tickets, orders, organizer data, and public event search. Account tools use a personal API token; discovery search routes through the user's signed-in eventbrite.com tab via ContextMint Bridge (the fetchproxy browser extension), reusing their authenticated session.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -494,7 +494,7 @@
         "repo": "chrischall/evite-mcp"
       },
       "description": "Evite tools for Claude — list events, guest lists & RSVPs, RSVP, message guests, and create/edit events via MCP",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -518,7 +518,7 @@
         "repo": "chrischall/flightaware-mcp"
       },
       "description": "Live flight tracking and aviation data via FlightAware AeroAPI — flights, airports, operators, schedules, and alerts",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -544,7 +544,7 @@
         "repo": "chrischall/freshbooks-mcp"
       },
       "description": "MCP server for FreshBooks — manage invoices, clients, estimates, and payments via natural language",
-      "version": "1.3.1",
+      "version": "1.4.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1212,7 +1212,7 @@
         "repo": "chrischall/hellofresh-mcp"
       },
       "description": "Unofficial HelloFresh (US) tools for Claude — subscription, weekly deliveries, menus, meal picks, skips and box sizes via MCP",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1285,7 +1285,7 @@
         "repo": "chrischall/honeybook-mcp"
       },
       "description": "HoneyBook client-portal MCP for Claude — view wedding-vendor contracts and invoices via MCP",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1330,7 +1330,7 @@
         "repo": "chrischall/iaqualink-mcp"
       },
       "description": "MCP server for iAqualink pool equipment — read pool/spa temperatures and equipment state, and switch pumps, heaters, lights and aux circuits with confirmation",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1354,7 +1354,7 @@
         "repo": "chrischall/infinitecampus-mcp"
       },
       "description": "Infinite Campus (Campus Parent) MCP server for Claude — grades, attendance, assignments, messages, and documents via natural language",
-      "version": "3.4.0",
+      "version": "3.4.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1379,7 +1379,7 @@
         "repo": "chrischall/ink-mcp"
       },
       "description": "Ink Cards for Claude — browse and personalize cards on your own account (read/prepare only) via MCP",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1403,7 +1403,7 @@
         "repo": "chrischall/insync-mcp"
       },
       "description": "Access an InSync Healthcare (Qualifacts) patient portal — read appointments, medications, allergies, messages, forms and balance, download files, and upload an insurance card (confirm-gated) — by signing in server-side or relaying through the user's signed-in browser tab.",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1463,7 +1463,7 @@
         "repo": "chrischall/jobber-mcp"
       },
       "description": "Read the Jobber Client Hub your home-service providers share with you — appointments, invoices, quotes and requests — via MCP",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1488,7 +1488,7 @@
         "repo": "chrischall/juggle-mcp"
       },
       "description": "MCP server for Juggle (whyjuggle.com) — browse your sits and sitters, read messages, and post or manage sits via natural language",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1511,7 +1511,7 @@
         "repo": "chrischall/kiaaccess-mcp"
       },
       "description": "Vehicle status, location, odometer, EV charge state, and confirmation-gated door, climate, and charging commands",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1559,7 +1559,7 @@
         "repo": "chrischall/microsoft-teams-mcp"
       },
       "description": "MCP server for Microsoft Teams — read any chat or channel, your unread messages, and their attachments, and send messages and reactions (each confirmed first), via your signed-in browser session",
-      "version": "0.18.0",
+      "version": "0.19.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1631,7 +1631,7 @@
         "repo": "chrischall/myatriumhealth-mcp"
       },
       "description": "Read MyAtriumHealth (Epic MyChart) records — test results, medications, allergies, immunizations, health issues, visits — by relaying requests through the user's signed-in browser tab via the ContextMint Bridge extension.",
-      "version": "1.8.2",
+      "version": "1.9.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1655,7 +1655,7 @@
         "repo": "chrischall/myersparkathleticzone-mcp"
       },
       "description": "MCP server for Myers Park HS athletics — schedules, teams, rosters, coaches, news and broadcast links. Reads the public site's server-rendered pages; no account or credentials required.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1703,7 +1703,7 @@
         "repo": "chrischall/office-outlook-mcp"
       },
       "description": "MCP server for Outlook / Microsoft 365 — triage unread mail, reply, answer meeting invites and schedule meetings, plus folders, calendar, contacts and tasks, with confirmation before anything is sent",
-      "version": "0.17.1",
+      "version": "0.19.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1728,7 +1728,7 @@
         "repo": "chrischall/ofw-mcp"
       },
       "description": "OurFamilyWizard co-parenting tools for Claude — messages, calendar, expenses, and journal via MCP",
-      "version": "2.32.0",
+      "version": "2.33.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1886,7 +1886,7 @@
         "repo": "chrischall/resy-mcp"
       },
       "description": "MCP server for Resy — search restaurants, book tables, manage reservations, favorites, and Priority Notify via natural language",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1911,7 +1911,7 @@
         "repo": "chrischall/rxlocal-mcp"
       },
       "description": "RxLocal (PioneerRx/RedSail) pharmacy patient-portal MCP for Claude — prescriptions, refill options, pharmacy messages, and confirm-gated refill requests and messages",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1957,7 +1957,7 @@
         "repo": "chrischall/setlist-mcp"
       },
       "description": "MCP server for setlist.fm — search concert setlists, artists, venues, and tours via natural language",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -1980,7 +1980,7 @@
         "repo": "chrischall/signupgenius-mcp"
       },
       "description": "SignUpGenius MCP server for Claude — sign-ups, slot reports, and groups via natural language. Free or Pro accounts.",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2002,7 +2002,7 @@
         "repo": "chrischall/simplepractice-mcp"
       },
       "description": "Use a SimplePractice Client Portal — appointments (request, cancel or reschedule, after you confirm), invoices and superbills, documents to sign, and practice announcements. Signs in with the portal's own passwordless emailed link; requests go straight to the portal's JSON:API over your own session.",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": {
         "name": "Chris Hall",
         "url": "https://github.com/chrischall"
@@ -2026,7 +2026,7 @@
         "repo": "chrischall/simplisafe-mcp"
       },
       "description": "MCP server for SimpliSafe — check system state and sensors, review events, arm/disarm, control smart locks",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2049,7 +2049,7 @@
         "repo": "chrischall/sixflags-mcp"
       },
       "description": "Six Flags tools for Claude — live wait times, park hours, shows, and day planning for Carowinds and the whole chain",
-      "version": "2.2.1",
+      "version": "2.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2120,7 +2120,7 @@
         "repo": "chrischall/splitwise-mcp"
       },
       "description": "MCP server for Splitwise — manage expenses, groups, and friends via natural language",
-      "version": "3.7.2",
+      "version": "3.7.3",
       "author": {
         "name": "Chris Hall"
       },
@@ -2142,7 +2142,7 @@
         "repo": "chrischall/tempo-api-mcp"
       },
       "description": "MCP server for Tempo — manage worklogs, plans, teams, accounts, and projects via natural language",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2177,7 +2177,7 @@
         "repo": "chrischall/therapyportal-mcp"
       },
       "description": "Use a TherapyNotes client portal (TherapyPortal) — upcoming appointments, paperwork, practice forms, balances, receipts and secure messages, document and receipt downloads, plus confirm-gated secure messages and document uploads. Signs in server-side or relays through the user's signed-in browser tab.",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2251,7 +2251,7 @@
         "repo": "chrischall/tock-mcp"
       },
       "description": "Tock (exploretock.com) restaurant discovery for Claude — relays through a companion Chrome extension in your signed-in exploretock.com tab.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2302,7 +2302,7 @@
         "repo": "chrischall/untappd-mcp"
       },
       "description": "MCP server for Untappd — search beers/breweries/venues, read profiles/check-ins/wishlists, and post check-ins, toasts, and comments",
-      "version": "2.8.0",
+      "version": "2.8.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -2352,7 +2352,7 @@
         "repo": "chrischall/vibo-mcp"
       },
       "description": "MCP server for Vibo — browse & manage events, timeline, songs, the DJ song ideas/questions, guests, and exports to Spotify/Apple Music",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2377,7 +2377,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.46.3",
+      "version": "0.47.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2400,7 +2400,7 @@
         "repo": "chrischall/workday-mcp"
       },
       "description": "Read-only MCP server for Workday — fetch tasks, pay, benefits and compensation through your signed-in session",
-      "version": "1.9.0",
+      "version": "1.10.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2424,7 +2424,7 @@
         "repo": "chrischall/workvivo-mcp"
       },
       "description": "Read-only Workvivo for Claude — feed, news, events, people, spaces and search through your signed-in session",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Chris Hall"
       },
@@ -2473,7 +2473,7 @@
         "repo": "chrischall/zola-mcp"
       },
       "description": "Zola wedding planning tools for Claude — vendors, budget, guests, seating, events, registry, inquiries, and more via MCP",
-      "version": "2.2.3",
+      "version": "2.3.0",
       "author": {
         "name": "Chris Hall"
       },

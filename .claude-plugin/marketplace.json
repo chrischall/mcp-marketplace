@@ -89,7 +89,7 @@
         "repo": "chrischall/alphaportal-mcp"
       },
       "description": "MCP server for AlphaPortal school-bus transportation — students, stops, live bus location, and notifications via natural language",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -136,7 +136,7 @@
         "repo": "chrischall/app-store-connect-mcp"
       },
       "description": "App Store Connect tools for Claude — apps, TestFlight, customer reviews, sales/finance reports, and team users via MCP",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -230,7 +230,7 @@
         "repo": "chrischall/band-mcp"
       },
       "description": "Unofficial BAND (band.us) tools for Claude — bands, posts, comments, events, members and chats via MCP",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -254,7 +254,7 @@
         "repo": "chrischall/boardgamearena-mcp"
       },
       "description": "Board Game Arena for Claude — your tables, game state, move advice and confirm-gated moves through your signed-in session",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -518,7 +518,7 @@
         "repo": "chrischall/flightaware-mcp"
       },
       "description": "Live flight tracking and aviation data via FlightAware AeroAPI — flights, airports, operators, schedules, and alerts",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -544,7 +544,7 @@
         "repo": "chrischall/freshbooks-mcp"
       },
       "description": "MCP server for FreshBooks — manage invoices, clients, estimates, and payments via natural language",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -618,7 +618,7 @@
         "path": "packages/gogcli-mcp"
       },
       "description": "Google Sheets (and more) for Claude via gogcli — read, write, and manage spreadsheets",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -646,7 +646,7 @@
         "path": "packages/gogcli-mcp-admin"
       },
       "description": "Google Workspace Admin for Claude via gogcli — auth + Workspace users, groups, group members and org units (Admin SDK Directory API)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -675,7 +675,7 @@
         "path": "packages/gogcli-mcp-adsense"
       },
       "description": "Google AdSense for Claude via gogcli — auth + read-only AdSense accounts, ad units, channels, payments and reports",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -702,7 +702,7 @@
         "path": "packages/gogcli-mcp-analytics"
       },
       "description": "Google Analytics for Claude via gogcli — auth + read-only GA4 account summaries and reports (Analytics Admin + Data APIs)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -729,7 +729,7 @@
         "path": "packages/gogcli-mcp-backup"
       },
       "description": "Encrypted Google account backups for Claude via gogcli — auth + gog backup (init, push, status, verify, export)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -756,7 +756,7 @@
         "path": "packages/gogcli-mcp-classroom"
       },
       "description": "Extended Google Classroom for Claude via gogcli — auth + full Classroom support (courses, rosters, coursework, submissions, announcements, topics, invitations)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -786,7 +786,7 @@
         "path": "packages/gogcli-mcp-config"
       },
       "description": "gogcli configuration for Claude — auth + gog config (get, set, list, keys, path, per-account Gmail no-send guards)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -812,7 +812,7 @@
         "path": "packages/gogcli-mcp-docs"
       },
       "description": "Extended Google Docs for Claude via gogcli — auth + full Docs and comments support",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -839,7 +839,7 @@
         "path": "packages/gogcli-mcp-drive"
       },
       "description": "Extended Google Drive for Claude via gogcli — auth + full Drive support (upload, download, permissions, comments, shared drives)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -868,7 +868,7 @@
         "path": "packages/gogcli-mcp-forms"
       },
       "description": "Google Forms for Claude via gogcli — auth + forms, questions, publishing, responses and response watches",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -894,7 +894,7 @@
         "path": "packages/gogcli-mcp-groups"
       },
       "description": "Google Groups for Claude via gogcli — auth + Google Groups and their members via the Cloud Identity API (Workspace only)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -921,7 +921,7 @@
         "path": "packages/gogcli-mcp-keep"
       },
       "description": "Google Keep for Claude via gogcli — auth + notes and attachments (Workspace only, via a service account with domain-wide delegation)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -947,7 +947,7 @@
         "path": "packages/gogcli-mcp-maps"
       },
       "description": "Trip mapping for Claude via gogcli — Google Places lookups (hours, website, phone, open-at checks) and trip stops as pins on a map",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -975,7 +975,7 @@
         "path": "packages/gogcli-mcp-photos"
       },
       "description": "Google Photos for Claude via gogcli — auth + app-created media and albums, uploads, and the Photos Picker",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1002,7 +1002,7 @@
         "path": "packages/gogcli-mcp-searchconsole"
       },
       "description": "Google Search Console for Claude via gogcli — auth + sites, search analytics queries, sitemaps and URL inspection",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1030,7 +1030,7 @@
         "path": "packages/gogcli-mcp-sheets"
       },
       "description": "Extended Google Sheets for Claude via gogcli — auth + full Sheets support",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1058,7 +1058,7 @@
         "path": "packages/gogcli-mcp-sites"
       },
       "description": "Google Sites for Claude via gogcli — auth + new Google Sites, listed and read as Drive files",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1084,7 +1084,7 @@
         "path": "packages/gogcli-mcp-slides"
       },
       "description": "Extended Google Slides for Claude via gogcli — auth + full Slides support (create, edit, export, templates, markdown)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1113,7 +1113,7 @@
         "path": "packages/gogcli-mcp-tasks"
       },
       "description": "Google Tasks for Claude via gogcli — auth + task lists and tasks (add, update, complete, move, clear)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1139,7 +1139,7 @@
         "path": "packages/gogcli-mcp-youtube"
       },
       "description": "YouTube for Claude via gogcli — auth + videos, channels, playlists, comments, subscriptions and search (YouTube Data API v3)",
-      "version": "4.14.0",
+      "version": "4.14.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1188,7 +1188,7 @@
         "repo": "chrischall/harristeeter-mcp"
       },
       "description": "MCP server for Harris Teeter — groceries, cart, pickup times and checkout",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1379,7 +1379,7 @@
         "repo": "chrischall/ink-mcp"
       },
       "description": "Ink Cards for Claude — browse and personalize cards on your own account (read/prepare only) via MCP",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -1511,7 +1511,7 @@
         "repo": "chrischall/kiaaccess-mcp"
       },
       "description": "Vehicle status, location, odometer, EV charge state, and confirmation-gated door, climate, and charging commands",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -1559,7 +1559,7 @@
         "repo": "chrischall/microsoft-teams-mcp"
       },
       "description": "MCP server for Microsoft Teams — read any chat or channel, your unread messages, and their attachments, and send messages and reactions (each confirmed first), via your signed-in browser session",
-      "version": "0.19.1",
+      "version": "0.19.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1584,7 +1584,7 @@
         "repo": "chrischall/mixbook-mcp"
       },
       "description": "Mixbook for Claude — make photo books, calendars, cards and prints and fill the cart on your own account (never checkout) via MCP",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -1608,7 +1608,7 @@
         "repo": "chrischall/musicbrainz-mcp"
       },
       "description": "MCP server for MusicBrainz — search/browse music metadata, fetch cover art, and submit tags, ratings, and collections",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1703,7 +1703,7 @@
         "repo": "chrischall/office-outlook-mcp"
       },
       "description": "MCP server for Outlook / Microsoft 365 — triage unread mail, reply, answer meeting invites and schedule meetings, plus folders, calendar, contacts and tasks, with confirmation before anything is sent",
-      "version": "0.19.1",
+      "version": "0.19.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1728,7 +1728,7 @@
         "repo": "chrischall/ofw-mcp"
       },
       "description": "OurFamilyWizard co-parenting tools for Claude — messages, calendar, expenses, and journal via MCP",
-      "version": "2.33.1",
+      "version": "2.33.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -1752,7 +1752,7 @@
         "repo": "chrischall/onehome-mcp"
       },
       "description": "MCP server for OneHome (CoreLogic) — search listings, get property details, photos, schools, saved searches",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "author": {
         "name": "Chris Hall"
       },
@@ -1933,7 +1933,7 @@
         "repo": "chrischall/schoolpass-mcp"
       },
       "description": "Students, arrival/dismissal calendar, pending pickup changes, authorized drivers, dismissal locations, and school info for a parent account",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -2026,7 +2026,7 @@
         "repo": "chrischall/simplisafe-mcp"
       },
       "description": "MCP server for SimpliSafe — check system state and sensors, review events, arm/disarm, control smart locks",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -2302,7 +2302,7 @@
         "repo": "chrischall/untappd-mcp"
       },
       "description": "MCP server for Untappd — search beers/breweries/venues, read profiles/check-ins/wishlists, and post check-ins, toasts, and comments",
-      "version": "2.8.2",
+      "version": "2.8.3",
       "author": {
         "name": "Chris Hall"
       },
@@ -2352,7 +2352,7 @@
         "repo": "chrischall/vibo-mcp"
       },
       "description": "MCP server for Vibo — browse & manage events, timeline, songs, the DJ song ideas/questions, guests, and exports to Spotify/Apple Music",
-      "version": "2.7.1",
+      "version": "2.7.2",
       "author": {
         "name": "Chris Hall"
       },
@@ -2377,7 +2377,7 @@
         "repo": "chrischall/warapp-mcp"
       },
       "description": "war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat",
-      "version": "0.47.0",
+      "version": "0.47.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -2400,7 +2400,7 @@
         "repo": "chrischall/workday-mcp"
       },
       "description": "Read-only MCP server for Workday — fetch tasks, pay, benefits and compensation through your signed-in session",
-      "version": "1.10.0",
+      "version": "1.10.1",
       "author": {
         "name": "Chris Hall"
       },
@@ -2423,8 +2423,8 @@
         "source": "github",
         "repo": "chrischall/workvivo-mcp"
       },
-      "description": "Read-only Workvivo for Claude — feed, news, events, people, spaces and search through your signed-in session",
-      "version": "0.6.0",
+      "description": "Workvivo for Claude — feed, news, events, people, spaces, search and shout-outs through your signed-in session",
+      "version": "0.7.0",
       "author": {
         "name": "Chris Hall"
       },

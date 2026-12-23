@@ -136,7 +136,7 @@ claude plugin install zillow-mcp@chrischall
 - **[Vibo](https://github.com/chrischall/vibo-mcp)** (`vibo-mcp`) — MCP server for Vibo — browse & manage events, timeline, songs, the DJ song ideas/questions, guests, and exports to Spotify/Apple Music
 - **[war.app (Warzone)](https://github.com/chrischall/warapp-mcp)** (`warapp-mcp`) — war.app (Warzone) game advisor for Claude — games, maps, bonuses, routes, live board, picks, turns, cards and chat
 - **[Workday](https://github.com/chrischall/workday-mcp)** (`workday-mcp`) — Read-only MCP server for Workday — fetch tasks, pay, benefits and compensation through your signed-in session
-- **[Workvivo](https://github.com/chrischall/workvivo-mcp)** (`workvivo-mcp`) — Read-only Workvivo for Claude — feed, news, events, people, spaces and search through your signed-in session
+- **[Workvivo](https://github.com/chrischall/workvivo-mcp)** (`workvivo-mcp`) — Workvivo for Claude — feed, news, events, people, spaces, search and shout-outs through your signed-in session
 - **[Zillow](https://github.com/chrischall/zillow-mcp)** (`zillow-mcp`) — MCP server for Zillow — search listings, get property details, Zestimate history, saved searches & homes, market reports
 - **[Zola](https://github.com/chrischall/zola-mcp)** (`zola`) — Zola wedding planning tools for Claude — vendors, budget, guests, seating, events, registry, inquiries, and more via MCP
 
